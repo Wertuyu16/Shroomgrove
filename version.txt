@@ -1,1 +1,1 @@
-1.0.72 https://github.com/Wertuyu16/Shroomgrove/releases/download/v1.0.72/shroomgrove.apk
+1.0.73 https://github.com/Wertuyu16/Shroomgrove/releases/download/v1.0.73/shroomgrove.apk
